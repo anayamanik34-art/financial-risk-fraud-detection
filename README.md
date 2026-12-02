@@ -39,3 +39,11 @@ Amount, account age, transaction count in the past hour, distance from the usual
 - `outputs/` — generated scores (ignored by Git)
 
 Real fraud systems need representative data, leakage controls, calibrated thresholds, monitoring, human review, and careful assessment of false positives.
+
+## Screenshots and sample output
+
+This is a script-based model demonstration with no graphical interface. The generated outputs/scored_transactions.csv and printed evaluation metrics are its reviewable outputs.
+
+## Business value
+
+The example demonstrates how anomaly scores can prioritize records for human review. It explicitly avoids treating model flags as confirmed fraud or as a production financial decision.
