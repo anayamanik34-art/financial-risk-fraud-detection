@@ -47,3 +47,7 @@ This is a script-based model demonstration with no graphical interface. The gene
 ## Business value
 
 The example demonstrates how anomaly scores can prioritize records for human review. It explicitly avoids treating model flags as confirmed fraud or as a production financial decision.
+
+## Tech stack
+
+Python 3.10+ · pandas · scikit-learn · Isolation Forest.
